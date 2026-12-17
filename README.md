@@ -22,7 +22,7 @@ Công cụ chuyển đổi ảnh và video hàng loạt trên Windows bằng Pyt
 
 ```text
 autochage/
-├── at.py                        # Mã nguồn ứng dụng giao diện Tkinter
+├── hi.py                        # Mã nguồn ứng dụng giao diện Tkinter
 ├── README.md                    # Tài liệu hướng dẫn sử dụng
 ├── hnghiazzr6_config.json       # File cấu hình sinh tự động khi lưu/chạy
 ├── ffmpeg.exe                   # (Tùy chọn) Đặt cùng thư mục nếu không dùng PATH
